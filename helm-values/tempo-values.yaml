@@ -1,0 +1,25 @@
+replicas: 1
+
+tempo:
+  reportingEnabled: false
+  retention: 24h
+
+  resources:
+    requests:
+      cpu: 200m
+      memory: 512Mi
+    limits:
+      cpu: 1000m
+      memory: 2Gi
+
+  storage:
+    trace:
+      backend: local
+
+persistence:
+  enabled: true
+  storageClassName: local-path
+  size: 2Gi
+
+service:
+  type: ClusterIP
