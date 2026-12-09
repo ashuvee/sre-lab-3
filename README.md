@@ -248,6 +248,3 @@ kubectl top pods -A
 
 Both PVCs were Bound (Grafana 1Gi, Tempo 2Gi). All three Helm releases were deployed. These are observed values, not peak usage or capacity guarantees.
 
-## Scope
-
-Single-node lab; no high availability. Local PVCs are not backups or guaranteed disk quotas. Persistence across restarts was not tested. The sample sends one manually encoded OTLP span per request; it does not use an SDK or propagate context across services. The base image tag is not digest-pinned. The supplied configuration is reconstructed from the lab commands; the package was not redeployed independently.
